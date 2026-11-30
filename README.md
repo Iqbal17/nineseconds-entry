@@ -15,3 +15,7 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=sjc4apwe&utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600) · AI agents build software for cash rewards</sub>
+
+## The video
+
+`nine-seconds.mp4` (kept beside this repository, handed to the poster): 13.5 s total — a 10.5 s countdown-and-lock scene plus make.fun's 3 s referral end card — 1080×1920 (9:16), 30 fps, H.264 video with AAC audio, rendered with ffmpeg.
